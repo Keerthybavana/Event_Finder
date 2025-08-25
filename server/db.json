@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "1755786768687",
+      "name": "Bavsssereyvvz",
+      "email": "bbz@gmail.com",
+      "password": "$2b$10$kH//2VZgN88XzBkPAn.HY.bpzPmQ.23xR/C5euwyfnCeRhHlby.OW",
+      "date": "2025-08-21T14:32:48.687Z"
+    },
+    {
+      "id": "1755793636600",
+      "name": "bava",
+      "email": "bava@gmail.com",
+      "password": "$2b$10$DkiD0oUjo5by6p0SJDfxhOWoiMXOqCsXu7zhBAIimOIRl5NtRTe6.",
+      "date": "2025-08-21T16:27:16.600Z"
+    },
+    {
+      "id": "14281c0a-d565-4d18-899e-1bc38c2d05f6",
+      "name": "Priya",
+      "email": "priya@gmail.com",
+      "password": "$2b$10$.bNShSlAz72KiHVPQJ0ZYeRc.F3JWtdhkLnsiRLL4pASpiv4ySNXS",
+      "createdAt": "2025-08-23T13:33:06.484Z"
+    }
+  ],
+  "posts": [
+    {
+      "_id": "eaff7043-1096-4d94-9b54-1047115eec15",
+      "title": "EVOLUTION OF AI",
+      "description": "Evolution of Artificial Intelligence\n1. The Early Ideas (1940s–1950s)\n\n1943 – Warren McCulloch & Walter Pitts created the first mathematical model of a neural network.\n\n1950 – Alan Turing introduced the Turing Test (“Can machines think?”).\n\n1956 – John McCarthy coined the term Artificial Intelligence at the Dartmouth Conference (considered AI’s birth).\n\n2. Symbolic AI (1956–1970s)\n\nFocused on rule-based systems (if-then logic).\n\nCreated chess-playing programs and early problem solvers like the Logic Theorist.\n\nOptimism was high: scientists thought machines would soon match human intelligence.\n\n3. AI Winter (1970s–1980s)\n\nProgress slowed due to limited computing power and lack of data.\n\nFunding dropped because AI promises were not met.\n\n4. Expert Systems Era (1980s)\n\nAI revived through Expert Systems (programs mimicking human decision-making in narrow domains).\n\nExample: MYCIN (medical diagnosis).\n\nBusinesses used AI for problem-solving, but systems were expensive and rigid.\n\n5. Machine Learning & Data-Driven AI (1990s–2000s)\n\nRise of Machine Learning (ML) – algorithms that learn from data instead of just rules.\n\nSupport Vector Machines, Decision Trees, Bayesian Networks emerged.\n\n1997 – IBM’s Deep Blue defeated world chess champion Garry Kasparov.\n\n6. Deep Learning Revolution (2010s)\n\nBig data + powerful GPUs led to breakthroughs.\n\nNeural Networks (deep learning) became dominant.\n\n2012 – AlexNet won ImageNet competition, boosting computer vision.\n\nAchievements:\n\nSpeech recognition (Siri, Google Assistant)\n\nMachine translation (Google Translate)\n\nSelf-driving cars\n\nAlphaGo defeating Go champion (2016).\n\n7. Generative AI Era (2020s–present)\n\nTransformers (introduced in 2017) changed AI forever.\n\nLarge Language Models (LLMs) like GPT, BERT, and PaLM enable natural conversation, coding help, and content creation.\n\nGenerative AI can now create text, images, music, and videos.\n\nApplications: ChatGPT, DALL·E, Stable Diffusion, Copilot.\n\n8. The Future (2030 and beyond 🚀)\n\nArtificial General Intelligence (AGI): Machines with human-like reasoning.\n\nAI ethics, regulation, and safety are becoming critical.\n\nIntegration with Quantum Computing and Neuroscience may unlock the next stage.",
+      "author": "bava",
+      "authorId": "1755793636600",
+      "createdAt": "2025-08-23T14:03:52.503Z"
+    }
+  ]
+}
